@@ -1,0 +1,8 @@
+# https://nixpacks.com/docs/configuration/file
+
+[dependencies]
+# Specify your runtime (e.g., nodejs, python, ruby)
+# nodejs = "18.x"
+
+[phases.setup]
+    aptPkgs = ['ghostscript']
